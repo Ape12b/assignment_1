@@ -1,0 +1,18 @@
+# Python interpreter and package artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local environments and notebook state
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.DS_Store
+
+# New local datasets or generated data should not be added by default.
+# This does not remove datasets already tracked; review their provenance separately.
+data/
